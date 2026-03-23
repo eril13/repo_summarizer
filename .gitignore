@@ -1,0 +1,5 @@
+.idea/
+.env
+__pycache__/
+
+test_connection.py
